@@ -530,7 +530,7 @@ credenciales.
 - **Proyecto 2 — AI Coach** (`#p2case`, sep. 2026 – actualidad): app de Juan Vallejos para que
   entrenadores, gimnasios y nutricionistas entreguen programas en el celular. Entrevistas a 6 coaches
   (4 de 6 sin computadora → app nativa), 5 tests de usabilidad presenciales, lanzada en iOS. Los
-  cinco pasos van sin foto (`.step-solo`) hasta que haya capturas. Cada tarjeta `.pcard.is-link`
+  pasos 2 a 4 llevan capturas (`p2-*.jpg`; en la web vieja se borraron bio, foto y precio). Cada tarjeta `.pcard.is-link`
   va al caso que indica su botón `[data-goto]`; para un proyecto nuevo, sumar chip, caso y tarjeta.
 - **Contacto:** antonella.m.barone@gmail.com · LinkedIn `antonella-barone2003` · Vicente López, BA.
 - **Volver al menú (`.volver`):** botón fijo que sube al índice desde adentro de una sección.
