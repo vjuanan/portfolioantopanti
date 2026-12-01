@@ -234,11 +234,11 @@ El orden lo pidió Antonella: primero quién es, después qué sabe, dónde lo a
 
 ### El sello circular del hero (`.badge`)
 
-El anillo de texto que gira alrededor de la flecha de bajada dice **"UX RESEARCH · INSIGHTS ·"**
-(antes sumaba "cuali + cuanti", se sacó a pedido). El texto va sobre un `<textPath>` y **tiene
+El anillo de texto que gira alrededor de la flecha de bajada dice **"UX RESEARCH · DESIGN ·"**
+(antes "UX RESEARCH · INSIGHTS ·", y antes sumaba "cuali + cuanti"; se cambió a pedido). El texto va sobre un `<textPath>` y **tiene
 que medir exactamente lo mismo que el círculo**, 239 unidades: si mide menos queda un hueco a la
 vista, si mide más se pisa en la costura. Con el cuerpo fijo en 11.2 px, lo que ajusta es el
-`letter-spacing` — hoy 3.85 px para 25 caracteres.
+`letter-spacing` — hoy 4.66 px para 23 caracteres.
 
 **Si cambiás el texto del sello, recalibrálo:**
 `document.querySelector('.badge svg text').getComputedTextLength()` tiene que dar ≈ 239.
@@ -521,8 +521,17 @@ credenciales.
     del borde contra el que se alinea el texto de abajo.
 
   Se tipea junto con el cargo: ver `.teclea` y `data-teclea-seq` más arriba.
-- **Formación:** Sociología UBA 2022–2026, Curso Inicial de programación con Python (Agencia de
-  Habilidades para el Futuro, 2024), Inglés B2 (FCE), Curso Inicial de Diseño UX/UI, Lovable L1.
+- **Formación:** Licenciatura en Sociología UBA, marzo 2022 – noviembre 2026 (finalizada), Curso
+  Inicial de programación con Python (Agencia de Habilidades para el Futuro, 2024), Inglés B2 (FCE),
+  Curso Inicial de Diseño UX/UI (finalizado), Lovable L1.
+- **Enfoque (dic. 2026):** el sitio pasó de "Research & Insights" a **"Research & Design"**. Antonella
+  pidió que UX research sea una habilidad más y no la única: también diseño (Figma, wireframes,
+  páginas web), análisis y resolución de problemas. Va a sumar proyectos de diseño.
+- **Proyecto 2 — AI Coach** (`#p2case`, sep. 2026 – actualidad): app de Juan Vallejos para que
+  entrenadores, gimnasios y nutricionistas entreguen programas en el celular. Entrevistas a 6 coaches
+  (4 de 6 sin computadora → app nativa), 5 tests de usabilidad presenciales, lanzada en iOS. Los
+  cinco pasos van sin foto (`.step-solo`) hasta que haya capturas. Cada tarjeta `.pcard.is-link`
+  va al caso que indica su botón `[data-goto]`; para un proyecto nuevo, sumar chip, caso y tarjeta.
 - **Contacto:** antonella.m.barone@gmail.com · LinkedIn `antonella-barone2003` · Vicente López, BA.
 - **Volver al menú (`.volver`):** botón fijo que sube al índice desde adentro de una sección.
   Va justo encima del WhatsApp (74 px) y es su negativo — crema con borde camel, contra el
