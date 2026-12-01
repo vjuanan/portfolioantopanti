@@ -541,6 +541,11 @@ credenciales.
   pasos 3 y 4 tienen tamaños muy dispares, por eso van en `.step-media.libre`: cada `<figure>` pide
   su ancho con `--fw` y envuelven centradas. La captura grande después del contexto va en
   `.step-media.case-wide`.
+- **Proyecto 4 — Picadito** (`#p4case`, oct. 2026): proyecto final del curso de Diseño UX/UI
+  (Plataforma 5), con Design Thinking en cuatro etapas (empatizar, definir, idear, prototipar). La
+  empatía es ficticia y no hubo testeo: el texto lo aclara y hay que mantenerlo. Las imágenes `p4-*`
+  son capturas del Figma (archivo `41qt4EtOUaWROERFNfehPd`, frame "Entrega Final"); el botón
+  `.case-cta` lleva al prototipo navegable. Reemplaza el "no sumar el curso de diseño".
 - **Contacto:** antonella.m.barone@gmail.com · LinkedIn `antonella-barone2003` · Vicente López, BA.
 - **Volver al menú (`.volver`):** botón fijo que sube al índice desde adentro de una sección.
   Va justo encima del WhatsApp (74 px) y es su negativo — crema con borde camel, contra el
