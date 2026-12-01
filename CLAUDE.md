@@ -546,8 +546,8 @@ credenciales.
   empatía es ficticia y no hubo testeo: el texto lo aclara y hay que mantenerlo. Las imágenes `p4-*`
   son capturas del Figma (archivo `41qt4EtOUaWROERFNfehPd`, frame "Entrega Final"); el botón
   `.case-cta` lleva al prototipo navegable. Reemplaza el "no sumar el curso de diseño".
-- **Orden de los proyectos (dic. 2026):** cronológico, del más antiguo al más reciente: 1 HS Brands
-  (ene. 2026), 2 Emprende Ya (ago.), 3 AI Coach (sep.), 4 Picadito (oct.). Los ids internos
+- **Orden de los proyectos (dic. 2026):** del más reciente al más antiguo (lo pidió así): 1 Picadito
+  (oct. 2026), 2 AI Coach (sep.), 3 Emprende Ya (ago.), 4 HS Brands (ene.). Los ids internos
   (`p1case`…`p4case`, `data-filter`, `data-goto`) **no** siguen la numeración visible: p3 es HS
   Brands, p1 Emprende Ya, p2 AI Coach, p4 Picadito. Al sumar uno, reordená chips, tarjetas y casos
   y renumerá sólo los textos `Proyecto N ·`.
