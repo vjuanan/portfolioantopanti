@@ -534,6 +534,13 @@ credenciales.
   va al caso que indica su botón `[data-goto]`; para un proyecto nuevo, sumar chip, caso y tarjeta.
   Las tarjetas resumen llevan el logo de cada app (`.pc-logo`, sello redondo a la derecha; bajo
   880 px pasa al flujo, chico, arriba del título).
+- **Proyecto 3 — HS Brands** (`#p3case`, enero 2026): oportunidadeshsbrands.com, la web de
+  proyectos de mystery shopping que Antonella diseñó y desarrolló con Lovable (Gemini y ChatGPT para
+  los prompts, base en Excel, redirección a WhatsApp). Volvió como caso completo a pedido suyo
+  (dic. 2026); reemplaza el "no sumar HS Brands". Logo: `logo-hsbrands-2026.png`. Las fotos de los
+  pasos 3 y 4 tienen tamaños muy dispares, por eso van en `.step-media.libre`: cada `<figure>` pide
+  su ancho con `--fw` y envuelven centradas. La captura grande después del contexto va en
+  `.step-media.case-wide`.
 - **Contacto:** antonella.m.barone@gmail.com · LinkedIn `antonella-barone2003` · Vicente López, BA.
 - **Volver al menú (`.volver`):** botón fijo que sube al índice desde adentro de una sección.
   Va justo encima del WhatsApp (74 px) y es su negativo — crema con borde camel, contra el
