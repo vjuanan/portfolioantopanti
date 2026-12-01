@@ -525,8 +525,8 @@ credenciales.
   Inicial de programación con Python (Agencia de Habilidades para el Futuro, 2024), Inglés B2 (FCE),
   Curso Inicial de Diseño UX/UI (2026), Lovable L1.
 - **Enfoque (dic. 2026):** el sitio pasó de "Research & Insights" a **"Research & Design"**. Antonella
-  pidió que UX research sea una habilidad más y no la única: también diseño (Figma, wireframes,
-  páginas web), análisis y resolución de problemas. Va a sumar proyectos de diseño.
+  pidió que UX research sea una habilidad más y no la única: también diseño aplicado a la
+  resolución de problemas, y análisis. **No arma páginas web en Figma**: no decirlo. Va a sumar proyectos de diseño.
 - **Proyecto 2 — AI Coach** (`#p2case`, sep. 2026 – actualidad): app de Juan Vallejos para que
   entrenadores, gimnasios y nutricionistas entreguen programas en el celular. Entrevistas a 6 coaches
   (4 de 6 sin computadora → app nativa), 5 tests de usabilidad presenciales, lanzada en iOS. Los
