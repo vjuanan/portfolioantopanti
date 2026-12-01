@@ -521,9 +521,9 @@ credenciales.
     del borde contra el que se alinea el texto de abajo.
 
   Se tipea junto con el cargo: ver `.teclea` y `data-teclea-seq` más arriba.
-- **Formación:** Licenciatura en Sociología UBA, marzo 2022 – noviembre 2026 (finalizada), Curso
+- **Formación:** Licenciatura en Sociología UBA, marzo 2022 – noviembre 2026, Curso
   Inicial de programación con Python (Agencia de Habilidades para el Futuro, 2024), Inglés B2 (FCE),
-  Curso Inicial de Diseño UX/UI (finalizado), Lovable L1.
+  Curso Inicial de Diseño UX/UI (2026), Lovable L1.
 - **Enfoque (dic. 2026):** el sitio pasó de "Research & Insights" a **"Research & Design"**. Antonella
   pidió que UX research sea una habilidad más y no la única: también diseño (Figma, wireframes,
   páginas web), análisis y resolución de problemas. Va a sumar proyectos de diseño.
