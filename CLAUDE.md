@@ -532,6 +532,8 @@ credenciales.
   (4 de 6 sin computadora → app nativa), 5 tests de usabilidad presenciales, lanzada en iOS. Los
   pasos 2 a 4 llevan capturas (`p2-*.jpg`; en la web vieja se borraron bio, foto y precio). Cada tarjeta `.pcard.is-link`
   va al caso que indica su botón `[data-goto]`; para un proyecto nuevo, sumar chip, caso y tarjeta.
+  Las tarjetas resumen llevan el logo de cada app (`.pc-logo`, sello redondo a la derecha; bajo
+  880 px pasa al flujo, chico, arriba del título).
 - **Contacto:** antonella.m.barone@gmail.com · LinkedIn `antonella-barone2003` · Vicente López, BA.
 - **Volver al menú (`.volver`):** botón fijo que sube al índice desde adentro de una sección.
   Va justo encima del WhatsApp (74 px) y es su negativo — crema con borde camel, contra el
