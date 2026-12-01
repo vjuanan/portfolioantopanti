@@ -437,6 +437,28 @@ button.pc-link { font: inherit; background: none; border: 0; padding: 0; cursor:
   .pcard.is-link:hover .pc-link svg { transform: translateX(4px); }
 }
 
+/* ——— Logo de la app en la tarjeta resumen ———
+   Ocupa el hueco que deja el texto a la derecha: un sello redondo, apenas
+   inclinado como las fotos del caso, que se endereza al pasar el mouse.
+   En pantallas angostas el texto usa todo el ancho, así que el logo baja al
+   flujo, chico, arriba del título. */
+.pc-logo { position: absolute; right: clamp(34px, 5vw, 70px); top: 54%;
+  width: clamp(104px, 11vw, 148px); aspect-ratio: 1; border-radius: 50%;
+  background: #fff; overflow: hidden; pointer-events: none;
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--color-text) 16%, transparent),
+    0 0 0 6px color-mix(in srgb, var(--color-accent) 16%, transparent);
+  translate: 0 -50%; rotate: var(--lrot, -6deg);
+  transition: rotate 0.6s var(--spring), scale 0.6s var(--spring); }
+.pcard.alt .pc-logo { --lrot: 6deg; }
+.pc-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.pc-logo.cover img { object-fit: cover; }
+@media (hover: hover) { .pcard.is-link:hover .pc-logo { rotate: 0deg; scale: 1.06; } }
+@media (max-width: 880px) {
+  .pc-logo { position: static; display: block; translate: none; width: 64px; margin-bottom: 14px;
+    box-shadow: 0 6px 18px color-mix(in srgb, var(--color-text) 14%, transparent),
+      0 0 0 4px color-mix(in srgb, var(--color-accent) 16%, transparent); }
+}
+
 /* ——— PROYECTO 1: el caso completo, lámina por lámina ——— */
 .case { position: relative; margin-bottom: clamp(48px, 8vw, 104px);
   --fall: 70px; --tilt: -1.6deg; }
@@ -1344,6 +1366,7 @@ footer a:hover, footer a:active { color: var(--color-accent-700); }
     <div class="plist" id="plist">
       <article class="pcard is-link" tabindex="0" role="button" data-cat="teaser" data-reveal
                aria-label="Ver el caso completo de Emprende Ya" style="background: var(--color-surface); color: var(--color-text)">
+        <span class="pc-logo" aria-hidden="true"><img src="assets/logo-emprendeya.png" alt="" loading="lazy" /></span>
         <div class="pc-top">
           <div>
             <p class="pc-kick">Proyecto 1 · UX Research · Agosto 2026</p>
@@ -1359,6 +1382,7 @@ footer a:hover, footer a:active { color: var(--color-accent-700); }
       </article>
       <article class="pcard is-link" tabindex="0" role="button" data-cat="teaser" data-reveal
                aria-label="Ver el caso completo de AI Coach" style="background: var(--color-surface); color: var(--color-text)">
+        <span class="pc-logo cover" aria-hidden="true"><img src="assets/logo-aicoach.png" alt="" loading="lazy" /></span>
         <div class="pc-top">
           <div>
             <p class="pc-kick">Proyecto 2 · UX Research · Septiembre 2026</p>
