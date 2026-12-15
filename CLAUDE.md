@@ -625,3 +625,22 @@ Ninguna es urgente; el sitio está terminado y en producción. Son las líneas a
 - [ ] Sin analítica. Vercel Analytics se activa desde el panel del proyecto, sin tocar código.
 - [ ] El sitio ignora `prefers-reduced-motion` a propósito (ver arriba). Si alguna vez se busca
       cumplir accesibilidad estricta, ese es el primer punto a revisar.
+
+## Gasto de IA: modelo, esfuerzo y contexto (REGLA DEL DUEÑO, 2026-12-15 — todo agente, todo repo)
+
+El dueño gastaba tres cuentas de USD 200 por semana; la mayor parte se iba en charlas larguísimas que se releen enteras
+en cada paso. Vale para Claude Code, Codex, Antigravity y cualquier otro agente, en este repo y en todos.
+
+- **Modelo y esfuerzo según la tarea, nunca el máximo por costumbre.** Lo difícil (lo que escribe en producción con
+  diseño propio, un bug sin causa clara, diseño de producto, textos nuevos para clientes) va con el modelo fuerte en
+  esfuerzo alto. Lo mecánico (leer, buscar, scripts, textos con receta, publicar) va con el intermedio. El esfuerzo
+  máximo, sólo si el dueño lo pide. Si el agente puede cambiarse solo el modelo (Claude Code: `set_session_model` y
+  `set_session_effort` sobre `"self"`), lo hace en el primer paso, sin preguntar, y lo dice en una línea; si algo
+  falla dos veces, sube al fuerte antes del tercer intento.
+- **Compactar a los 250 mil tokens.** Claude Code: `autoCompactWindow: 250000` en cada modelo de `modelSettings`;
+  Codex: `model_auto_compact_token_limit = 250000`.
+- **Una tarea por conversación.** Pasados los 200 mil tokens, lo nuevo va a una conversación nueva con un encargo corto.
+- **Leer una página es leer texto**, no sacarle captura: cada captura se relee en cada paso. Captura sólo para ver cómo
+  se ve algo.
+- **Las lecturas grandes van a un ayudante con el modelo intermedio** (de a uno): logs, muchos archivos, páginas
+  largas. Vuelve la conclusión y la charla principal no engorda.
